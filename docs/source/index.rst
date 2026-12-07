@@ -15,7 +15,7 @@ other information that should be provided before the tool is installed.
    :target: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_python_checker.yml
 
 .. |gen_gtkmm python package| image:: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_package_checker.yml/badge.svg
-   :target: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_package.yml
+   :target: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_package_checker.yml
 
 .. |gen_gtkmm interface checker| image:: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_interface_checker.yml/badge.svg
    :target: https://github.com/electux/gen_gtkmm/actions/workflows/gen_gtkmm_interface_checker.yml
@@ -67,10 +67,8 @@ To install **gen_gtkmm** type the following
     cd gen_gtkmm-x.y.z/
     # python3
     wget https://bootstrap.pypa.io/get-pip.py
-    python3 get-pip.py 
-    python3 -m pip install --upgrade setuptools
-    python3 -m pip install --upgrade pip
-    python3 -m pip install --upgrade build
+    python3 get-pip.py
+    python3 -m pip install --upgrade pip setuptools packaging build
     pip3 install -r requirements.txt
     python3 -m build --no-isolation --wheel
     pip3 install ./dist/gen_gtkmm-*-py3-none-any.whl

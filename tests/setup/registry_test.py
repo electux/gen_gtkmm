@@ -72,4 +72,4 @@ class TestGenGtkmmBundleRegistry(unittest.TestCase):
             GenGtkmmBundleRegistry.create_bundle(None)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenGtkmmBundleRegistry.get_version(), '1.2.0')
+        self.assertEqual(GenGtkmmBundleRegistry.get_version(), '1.2.1')
